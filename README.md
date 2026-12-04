@@ -37,7 +37,7 @@ With the local server running, install test-only packages into the ignored revie
 
 ```bash
 npm install --prefix .review/browser playwright @axe-core/playwright
-node scripts/check-browser.cjs
+node scripts/check-pages.cjs
 ```
 
 The checker defaults to Google Chrome on macOS. Set `CHROME_PATH` to the installed Chrome executable on another system. It checks 320, 390, 768, and 1440 px widths, keyboard access, image/asset loading, reduced motion, 200% text sizing, no-JavaScript navigation, console errors, and axe WCAG A/AA rules. Screenshots and a JSON result are written to `docs/review/`. These tools are not website runtime dependencies.
