@@ -6,7 +6,7 @@
   --line: #dcded8;
   --paper: #fff;
   --accent: #252724;
-  --measure: 1100px;
+  --measure: 920px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--ink);
   background: var(--paper);
@@ -611,4 +611,43 @@ dd {
   a {
     text-decoration: none;
   }
+}
+
+/* Multi-page editorial rhythm */
+nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .5em; }
+.intro { grid-template-columns: minmax(0,1fr) 150px; gap: 2.5rem; padding-block: 2.75rem; }
+.intro h1, .page-intro h1 { font-size: clamp(2.3rem, 5vw, 3.3rem); }
+.portrait { padding: 0; }
+.portrait img { width: 150px; height: 170px; }
+.portrait figcaption { font-size: .8125rem; }
+.personal-intro { padding-bottom: 2rem; }
+.personal-intro p { max-width: 70ch; margin-top: .8rem; }
+.personal-intro > a { display: inline-block; margin-top: .8rem; min-height: 44px; }
+.section { padding-top: 2rem; }
+.section-heading { margin-bottom: 1.7rem; }
+.timeline-logo { border: 0; border-radius: 0; width: 56px; height: 56px; padding: 3px; }
+.experience-row { grid-template-columns: 56px minmax(0,1fr); gap: 1.5rem; padding-bottom: 2rem; }
+.experience-row:not(:last-child)::before { top: 56px; left: 27px; }
+.page-intro { padding-block: 2.75rem 2rem; max-width: 72ch; }
+.page-intro p { color: var(--muted); }
+.page-intro > a { display: inline-block; min-height: 44px; }
+.work-previews { list-style: none; padding: 0; margin: 0 0 2rem; }
+.work-preview { display: flex; justify-content: space-between; gap: 2rem; border-top: 1px solid var(--line); padding-block: 1.3rem; }
+.work-preview p { margin-top: .5rem; max-width: 56ch; color: var(--muted); }
+.work-preview .secondary { flex: 0 0 160px; text-align: right; }
+.work-preview h3 a { display: inline-block; padding-block: .3rem; }
+.prose { padding-bottom: 2rem; max-width: 72ch; }
+.prose p { margin-top: 1rem; }
+.project-pagination, .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.project-pagination { border-top: 1px solid var(--line); padding-block: 1.5rem; justify-content: space-between; }
+.project-pagination a { min-height: 44px; display: inline-flex; align-items: center; }
+@media(max-width:640px) {
+ .intro { grid-template-columns: 1fr; gap: 1.3rem; padding-block: 2rem; }
+ .portrait img { width: 72px; height: 72px; }
+ .work-preview { display: block; }
+ .work-preview .secondary { display: block; text-align: left; margin-top: .7rem; }
+ .experience-row { grid-template-columns: 40px minmax(0,1fr); gap: 1rem; }
+ .timeline-logo { width: 40px; height: 40px; }
+ .experience-row:not(:last-child)::before { top: 40px; left: 19px; }
+ .header-inner nav { column-gap: .8rem; }
 }

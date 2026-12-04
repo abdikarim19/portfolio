@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dutchie · Abdikarim Mohamed</title>
+    <meta
+      name="description"
+      content="A receipt reader and a split engine that reconciles every cent."
+    />
+    <link
+      rel="canonical"
+      href="https://abdikarim19.netlify.app/work/dutchie/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dutchie · Abdikarim Mohamed" />
+    <meta
+      property="og:description"
+      content="A receipt reader and a split engine that reconciles every cent."
+    />
+    <meta
+      property="og:url"
+      content="https://abdikarim19.netlify.app/work/dutchie/"
+    />
+    <meta
+      property="og:image"
+      content="https://abdikarim19.netlify.app/assets/social-preview.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Abdikarim Mohamed, software engineer in Minneapolis"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="/">Abdikarim Mohamed.</a>
+        <nav aria-label="Main navigation">
+          <a href="/">Home</a><a href="/work/" aria-current="page">Work</a
+          ><a href="/about/">About</a
+          ><a href="mailto:abdikarimdm26@gmail.com">Contact</a
+          ><a href="/assets/Abdikarim-Mohamed-Resume.pdf"
+            >Résumé <span class="file-type">PDF</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="shell" tabindex="-1">
+      <header class="page-intro">
+        <a href="/work/">All projects</a>
+        <h1>Dutchie</h1>
+        <p>A receipt reader and a split engine that reconciles every cent.</p>
+      </header>
+      <article class="project" aria-labelledby="dutchie-heading">
+        <div class="project-meta">
+          <h2 id="dutchie-heading">Dutchie</h2>
+          <p>Splitting a bill,<br />down to the cent.</p>
+          <p class="status">In development · Not launched</p>
+          <p class="secondary">Source not publicly available</p>
+        </div>
+        <div class="project-body">
+          <p class="project-lede">
+            Dinner is shared. What everyone owes isn’t always obvious.
+          </p>
+          <p>
+            I’m collaborating on a mobile app that reads a receipt, lets people
+            claim their items, and calculates their share of tax, tips, and
+            discounts. My work includes the TypeScript split engine: the part
+            that makes sure the numbers agree.
+          </p>
+          <dl class="project-decisions">
+            <div>
+              <dt>Make the math explainable</dt>
+              <dd>
+                Amounts stay in integer cents. Largest-remainder rounding
+                assigns the leftover cents deterministically, and final shares
+                must reconcile to the receipt total.
+              </dd>
+            </div>
+            <div>
+              <dt>Keep receipt reading off the device</dt>
+              <dd>
+                The camera sends a receipt to a Supabase Edge Function backed by
+                Gemini. Extracted items are reviewed before they become part of
+                a bill.
+              </dd>
+            </div>
+          </dl>
+          <p class="project-note">
+            <strong>Where it stands:</strong> the native app, receipt reader,
+            and split engine are implemented. Billing state is stored on-device;
+            shared multi-user billing is still being built. Dutchie does not
+            move money.
+          </p>
+          <p class="stack">
+            <span>Built with</span> TypeScript · React Native · Expo · Supabase
+            Edge Functions · Gemini
+          </p>
+        </div>
+      </article>
+      <nav class="project-pagination" aria-label="More projects">
+        <a href="/work/">Back to selected work</a
+        ><a href="/work/hagspot/">Next: HagSpot</a>
+      </nav>
+    </main>
+    <footer class="shell site-footer">
+      <span>© <span id="year">2026</span> Abdikarim Mohamed</span>
+      <div class="footer-links">
+        <a href="mailto:abdikarimdm26@gmail.com">Email</a
+        ><a href="https://www.linkedin.com/in/abdikarimmohamed19/">LinkedIn</a
+        ><a href="https://github.com/abdikarim19">GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>
