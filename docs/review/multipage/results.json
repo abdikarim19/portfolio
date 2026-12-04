@@ -1,0 +1,123 @@
+{
+  "results": [
+    {
+      "route": "/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/work/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/work/",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/work/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/work/dutchie/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/work/dutchie/",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/work/dutchie/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/work/hagspot/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/work/hagspot/",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/work/hagspot/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/work/dugsi/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/work/dugsi/",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/work/dugsi/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/404.html",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/404.html",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "internalLinks": [
+    "/",
+    "/work/",
+    "/about/",
+    "/assets/Abdikarim-Mohamed-Resume.pdf",
+    "/work/dutchie/",
+    "/work/hagspot/",
+    "/work/dugsi/"
+  ],
+  "keyboard": "passed",
+  "reducedMotion": "passed",
+  "textZoom": "passed",
+  "noJavaScript": "passed"
+}
