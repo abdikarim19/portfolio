@@ -3,8 +3,8 @@
   color-scheme: light;
   --ink: #252724;
   --muted: #62655f;
-  --line: #dcded8;
-  --paper: #fff;
+  --line: #dcd5ca;
+  --paper: #f6f2eb;
   --accent: #252724;
   --measure: 920px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -64,11 +64,11 @@ h3 {
   font-weight: 600;
 }
 h2 {
-  font-size: 1.45rem;
+  font-size: 1.3rem;
   letter-spacing: -0.035em;
 }
 h3 {
-  font-size: 1.18rem;
+  font-size: 1.1rem;
   letter-spacing: -0.02em;
 }
 p + p {
@@ -164,7 +164,7 @@ h1 em {
   font-weight: 400;
 }
 .intro-text {
-  font-size: 1.12rem;
+  font-size: 1rem;
   max-width: 55ch;
   line-height: 1.7;
 }
@@ -249,7 +249,7 @@ h1 em {
   padding-block: 0.4rem;
 }
 .project-lede {
-  font-size: 1.2rem;
+  font-size: 1.075rem;
   line-height: 1.5;
   font-weight: 500;
   letter-spacing: -0.02em;
@@ -325,7 +325,7 @@ dd {
   padding: 7px;
   border: 1px solid var(--line);
   border-radius: 4px;
-  background: white;
+  background: var(--paper);
 }
 .timeline-logo img {
   width: 100%;
@@ -502,7 +502,7 @@ dd {
     font-size: clamp(2.9rem, 11vw, 4rem);
   }
   .intro-text {
-    font-size: 1.05rem;
+    font-size: 1rem;
   }
   .portrait {
     display: flex;
@@ -618,7 +618,7 @@ dd {
 /* Multi-page editorial rhythm */
 nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .5em; }
 .intro { grid-template-columns: minmax(0,1fr) 150px; gap: 2.5rem; padding-block: 2.75rem; }
-.intro h1, .page-intro h1 { font-size: clamp(2.3rem, 5vw, 3.3rem); }
+.intro h1, .page-intro h1 { font-size: clamp(2rem, 4.2vw, 2.8rem); }
 .portrait { padding: 0; }
 .portrait img { width: 150px; height: 170px; }
 .portrait figcaption { font-size: .8125rem; }
