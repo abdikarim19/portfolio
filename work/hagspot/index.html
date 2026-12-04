@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HagSpot · Abdikarim Mohamed</title>
+    <meta
+      name="description"
+      content="Room reservations and expiring check-ins for campus study spaces."
+    />
+    <link
+      rel="canonical"
+      href="https://abdikarim19.netlify.app/work/hagspot/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HagSpot · Abdikarim Mohamed" />
+    <meta
+      property="og:description"
+      content="Room reservations and expiring check-ins for campus study spaces."
+    />
+    <meta
+      property="og:url"
+      content="https://abdikarim19.netlify.app/work/hagspot/"
+    />
+    <meta
+      property="og:image"
+      content="https://abdikarim19.netlify.app/assets/social-preview.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Abdikarim Mohamed, software engineer in Minneapolis"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="/">Abdikarim Mohamed.</a>
+        <nav aria-label="Main navigation">
+          <a href="/">Home</a><a href="/work/" aria-current="page">Work</a
+          ><a href="/about/">About</a
+          ><a href="mailto:abdikarimdm26@gmail.com">Contact</a
+          ><a href="/assets/Abdikarim-Mohamed-Resume.pdf"
+            >Résumé <span class="file-type">PDF</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="shell" tabindex="-1">
+      <header class="page-intro">
+        <a href="/work/">All projects</a>
+        <h1>HagSpot</h1>
+        <p>Room reservations and expiring check-ins for campus study spaces.</p>
+      </header>
+      <article class="project" aria-labelledby="hagspot-heading">
+        <div class="project-meta">
+          <h2 id="hagspot-heading">HagSpot</h2>
+          <p>A place to study.<br />Less time looking.</p>
+          <p class="status">Modernization implemented · Not launched</p>
+          <a href="https://github.com/abdikarim19/hagspot"
+            >View HagSpot repository</a
+          >
+        </div>
+        <div class="project-body">
+          <p class="project-lede">
+            Finding a room and knowing how busy a space is are different
+            problems.
+          </p>
+          <p>
+            I built HagSpot around campus study spaces, with room reservations
+            and QR-based check-ins. The modernized web application replaces the
+            legacy PHP interface with a typed Next.js application.
+          </p>
+          <dl class="project-decisions">
+            <div>
+              <dt>Separate reservations from presence</dt>
+              <dd>
+                Bookable rooms and open study areas have separate data models. A
+                reservation describes a time slot; a check-in describes
+                someone’s recent presence.
+              </dd>
+            </div>
+            <div>
+              <dt>Give presence an expiration</dt>
+              <dd>
+                Check-ins expire after 20 minutes and can be refreshed or ended.
+                Authentication gates booking and check-in actions; Drizzle maps
+                the domain to PostgreSQL.
+              </dd>
+            </div>
+          </dl>
+          <p class="project-note">
+            <strong>Where it stands:</strong> modernization code is complete,
+            with service configuration required for bookings and presence. The
+            browsing demo uses sample availability; it is not a live campus
+            occupancy feed.
+          </p>
+          <p class="stack">
+            <span>Built with</span> Next.js · TypeScript · Supabase · PostgreSQL
+            · Drizzle · Tailwind CSS
+          </p>
+        </div>
+      </article>
+      <nav class="project-pagination" aria-label="More projects">
+        <a href="/work/">Back to selected work</a
+        ><a href="/work/dugsi/">Next: Dugsi School</a>
+      </nav>
+    </main>
+    <footer class="shell site-footer">
+      <span>© <span id="year">2026</span> Abdikarim Mohamed</span>
+      <div class="footer-links">
+        <a href="mailto:abdikarimdm26@gmail.com">Email</a
+        ><a href="https://www.linkedin.com/in/abdikarimmohamed19/">LinkedIn</a
+        ><a href="https://github.com/abdikarim19">GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>
